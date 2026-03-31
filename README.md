@@ -15,7 +15,7 @@ This project focuses on forecasting future monthly mean air temperature using hi
 
 -Evaluate model performance and accuracy
 
-#Technologies Used
+# Technologies Used
 
 -Python
 
